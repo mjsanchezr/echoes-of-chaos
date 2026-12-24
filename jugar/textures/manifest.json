@@ -1,0 +1,117 @@
+{
+  "stone": {
+    "source": "polyhaven:castle_wall_slates",
+    "meters": 2.5,
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "stoneDark": {
+    "source": "polyhaven:stone_wall_04",
+    "meters": 1.7000000476837158,
+    "authors": [
+      "Amal Kumar"
+    ]
+  },
+  "stoneTrim": {
+    "source": "polyhaven:rustic_stone_wall",
+    "meters": 1.5199998617172241,
+    "authors": [
+      "Dimitrios Savva"
+    ]
+  },
+  "plaster": {
+    "source": "polyhaven:white_plaster_rough_01",
+    "meters": 1,
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "roof": {
+    "source": "polyhaven:clay_roof_tiles_02",
+    "meters": 2.5,
+    "authors": [
+      "Amal Kumar"
+    ]
+  },
+  "roofSlate": {
+    "source": "polyhaven:roof_slates_02",
+    "meters": 3,
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "wood": {
+    "source": "polyhaven:weathered_planks",
+    "meters": 2,
+    "authors": [
+      "Dario Barresi",
+      "Dimitrios Savva"
+    ]
+  },
+  "woodDark": {
+    "source": "polyhaven:rough_wood",
+    "meters": 0.5,
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "woodDoor": {
+    "source": "polyhaven:medieval_wood",
+    "meters": 2,
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "bark": {
+    "source": "polyhaven:bark_willow",
+    "meters": 1,
+    "authors": [
+      "Dario Barresi",
+      "Dimitrios Savva"
+    ]
+  },
+  "rock": {
+    "source": "polyhaven:rock_face_03",
+    "meters": 2.6999995708465576,
+    "authors": [
+      "Dario Barresi",
+      "Rico Cilliers"
+    ]
+  },
+  "grass": {
+    "source": "polyhaven:forrest_ground_01",
+    "meters": 2,
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "sand": {
+    "source": "polyhaven:coast_sand_01",
+    "meters": 15,
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "snow": {
+    "source": "polyhaven:snow_02",
+    "meters": 2,
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "dirt": {
+    "source": "polyhaven:rocky_trail",
+    "meters": 2,
+    "authors": [
+      "Amal Kumar"
+    ]
+  },
+  "cobble": {
+    "source": "polyhaven:cobblestone_floor_04",
+    "meters": 1.5,
+    "authors": [
+      "Rob Tuytel"
+    ]
+  }
+}

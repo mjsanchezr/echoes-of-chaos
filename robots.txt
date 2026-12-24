@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /jugar/
+Sitemap: https://mjsanchezr.github.io/echoes-of-chaos/sitemap.xml

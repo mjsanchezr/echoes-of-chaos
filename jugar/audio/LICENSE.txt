@@ -1,0 +1,13 @@
+Echoes of Chaos: The Fallen Kingdom — sonidos
+
+Instrumentos (todos los .mp3 menos los de abajo): notas sueltas de dos bibliotecas de dominio público (CC0 1.0),
+recortadas, afinadas y puestas en bucle con tools/assets/audio/build.mjs:
+  - Versilian Community Sample Library (VCSL)            https://github.com/sgossner/VCSL
+  - VSCO 2 Community Edition                             https://github.com/sgossner/VSCO-2-CE
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+
+choirAh.mp3, choirOo.mp3 (el coro): hechos para el juego con tools/assets/audio/choir.mjs
+fx.mp3, amb.mp3, scene.mp3 (efectos, ambientes y sonidos de las escenas): hechos para el juego con tools/assets/audio/foley.mjs
+
+voz/*.mp3 (el doblaje): voces sintéticas inventadas para cada personaje con Qwen3-TTS (https://github.com/QwenLM/Qwen3-TTS, Apache 2.0)
+y tools/assets/voces. No son de ninguna persona ni imitan a nadie.

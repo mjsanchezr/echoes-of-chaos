@@ -1,0 +1,6 @@
+Modelos y animaciones: Quaternius (https://quaternius.com), CC0 1.0 Universal (dominio público).
+Packs: Universal Base Characters, Modular Character Outfits - Fantasy, Universal Animation Library 1 y 2 (ediciones Standard gratuitas).
+Procesados para la web por tools/assets/build-characters.mjs (recorte de la cabeza, esqueleto único, WebP, meshopt).
+
+cast/ y people/ (los héroes y la gente): esculpidos para el juego con tools/assets/sculpt; las cabezas, a partir de la malla base, las formas, las pieles y los
+gestos de MakeHuman (https://static.makehumancommunity.org/), CC0 1.0. De sus programas (AGPL y GPL) no hay código.

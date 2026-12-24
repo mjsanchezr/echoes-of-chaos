@@ -1,0 +1,19 @@
+{
+  "name": "Echoes of Chaos: The Fallen Kingdom",
+  "short_name": "Echoes of Chaos",
+  "description": "Aventura cooperativa de 1 a 4 jugadores en el reino caído de Vaelmoor. En el ordenador, la tableta o el teléfono, en la misma sala.",
+  "lang": "es",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#16111f",
+  "theme_color": "#16111f",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
